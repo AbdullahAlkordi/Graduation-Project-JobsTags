@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "124194754649",
+    "project_id": "last-jobs-tags",
+    "storage_bucket": "last-jobs-tags.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:124194754649:android:7f2842bc9e7cef060fa148",
+        "android_client_info": {
+          "package_name": "com.example.jobstags"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBj_cZ5DhUUo8nmg84G9ze2Agd__1veCmY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
